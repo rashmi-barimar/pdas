@@ -1,0 +1,8 @@
+.content-height{
+    min-height: 9rem;
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+    .content-height{
+        min-height: 11.5rem;
+    }
+}
