@@ -1,4 +1,3 @@
-import "./App.css";
 import "bulma/css/bulma.css";
 import { ProfileCard } from "./ProfileCard";
 import alexa from "./images/alexa.png";
